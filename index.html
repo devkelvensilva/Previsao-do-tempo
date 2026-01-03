@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script defer src="index.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Previsao do Tempo</title>
+  </head>
+  <body>
+    <div class="container">
+      <input class="cidade-input" type="text" placeholder="Digite a cidade" />
+      <button id="buscar">
+        <img
+          src="https://www.svgrepo.com/show/488200/find.svg"
+          alt="botao-buscar"/>
+      </button>
+      <div class="container-cidade">
+          <h2 class="cidade"></h2>
+          <p class="temperatura"></p>
+      </div>
+      <div class="container-informacoes">
+        <img src="https://openweathermap.org/img/wn/04d.png" alt="imagem-do-tempo" class="img-previsao"/>
+        <p class="info-previsao"></p>
+      </div>
+      <p class="info-humidade"></p>
+    </div>
+  </body>
+</html>
